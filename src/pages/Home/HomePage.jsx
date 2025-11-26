@@ -35,7 +35,7 @@ function HomePage() {
         </div>
       </SectionWrapper>
 
-      {/* 🟢 Flash Sales Section */}
+      {/*  Flash Sales Section */}
       <SectionWrapper className="ml-[135px] mt-[140px]">
         <FlashSalesSection showAll={showAllFlashSales} onToggleShowAll={handleViewAll} />
       </SectionWrapper>
@@ -52,7 +52,7 @@ function HomePage() {
         <Line3 className="w-[1170px]" />
       </SectionWrapper>
 
-      {/* 🟢 Browse by Category */}
+      {/*  Browse by Category */}
       <SectionWrapper className="mt-[80px]">
         <BrowsByCatagory />
       </SectionWrapper>
@@ -61,27 +61,27 @@ function HomePage() {
         <Line3 className="w-[1170px]" />
       </SectionWrapper>
 
-      {/* 🟢 Best Selling */}
+      {/*  Best Selling */}
       <SectionWrapper className="mt-[70px]">
         <BestSellingProducts />
       </SectionWrapper>
 
-      {/* 🟢 Promo */}
+      {/*  Promo */}
       <SectionWrapper className="mt-[140px]">
         <PromoSection />
       </SectionWrapper>
 
-      {/* 🟢 Explore Products */}
+      {/*  Explore Products */}
       <SectionWrapper className="mt-[70px]">
         <ExploreProductsSection />
       </SectionWrapper>
 
-      {/* 🟢 New Arrival */}
+      {/*  New Arrival */}
       <SectionWrapper className="mt-[140px]">
         <NewArrival />
       </SectionWrapper>
 
-      {/* 🟢 Features */}
+      {/*  Features */}
       <SectionWrapper className="mt-[140px]">
         <FeaturesSection />
       </SectionWrapper>
